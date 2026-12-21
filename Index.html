@@ -1,0 +1,76 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MarketBot AI</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#0b1020;color:white;font-family:Arial,sans-serif;padding:22px}
+header{display:flex;justify-content:space-between;align-items:center}
+.logo{font-size:25px;font-weight:bold;color:#42e6a4}
+.badge{background:#163c34;color:#42e6a4;padding:8px 12px;border-radius:20px}
+h1{margin-top:45px;font-size:30px}
+p{color:#9ca9bd}
+.card{background:#151e32;border:1px solid #27344d;border-radius:15px;padding:20px;margin:18px 0}
+.label{color:#9ca9bd;font-size:14px}
+.value{font-size:30px;font-weight:bold;margin-top:12px}
+button{width:100%;padding:15px;border:0;border-radius:10px;font-size:16px;font-weight:bold;margin-top:12px;background:#42e6a4;color:#07140f}
+button.secondary{background:#26334a;color:white}
+input{width:100%;padding:13px;background:#0b1020;border:1px solid #34435e;border-radius:8px;color:white;margin-top:10px}
+footer{text-align:center;color:#77849b;font-size:12px;margin-top:35px}
+</style>
+</head>
+<body>
+<header>
+<div class="logo">MARKETBOT AI</div>
+<div class="badge">DEMO MODE</div>
+</header>
+
+<h1>Trading Dashboard</h1>
+<p>Your automated trading control center.</p>
+
+<div class="card">
+<div class="label">Account Balance</div>
+<div class="value">$100.00</div>
+<p>Sample display only — not connected to Deriv.</p>
+</div>
+
+<div class="card">
+<div class="label">Trading Platform</div>
+<div class="value">Deriv MT5</div>
+<p id="status">Not connected</p>
+<button onclick="document.getElementById('status').innerText='Connection setup required. No account connected.'">
+Check Connection
+</button>
+</div>
+
+<div class="card">
+<div class="label">Trading Settings</div>
+<p>Trading Symbol</p>
+<input value="XAUUSD" readonly>
+<p>Risk per trade</p>
+<input value="1%" readonly>
+<p>Trading Mode</p>
+<input value="Demo" readonly>
+<button onclick="alert('Trading engine is not connected yet.')">
+Start Bot
+</button>
+<button class="secondary" onclick="alert('No live trades are running.')">
+Stop Bot
+</button>
+</div>
+
+<div class="card">
+<div class="label">Trading Activity</div>
+<div class="value">No trades yet</div>
+<p>Your trading history will appear here after integration.</p>
+</div>
+
+<footer>
+MARKETBOT AI © 2026<br>
+Demo dashboard. No real trades are executed.
+</footer>
+</body>
+</html>
